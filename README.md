@@ -10,4 +10,4 @@ Building open-source projects and software for **Linux** and **Windows**.
 
 ### Environment
 
-Arch Linux · Git · VS Code
+Arch Linux · Git · Zed
